@@ -1,0 +1,30 @@
+{
+  
+  "compilerOptions": {
+    /* === 파일 경로 설정 === */
+    "rootDir": "./",
+    "outDir": "./dist",
+
+    /* === Node.js 환경 설정 === */
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "allowSyntheticDefaultImports": true,
+    "skipLibCheck": true,
+
+    /* === 타입 관련 === */
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+
+    /* === 소스맵 === */
+    "sourceMap": true,
+    "declaration": true,
+
+    /* === Node 타입 추가 === */
+    "types": ["node"]
+  },
+  "include": ["./**/*.ts"],
+  "exclude": ["node_modules", "dist"]
+}
